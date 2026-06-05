@@ -1,0 +1,994 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Professional Roofing Services in Quebec | Newcastle Roofing</title>
+  <meta name="description" content="Newcastle Roofing offers reliable residential and commercial roofing services in Quebec. Enjoy free consultations and high-quality roofing solutions tailored to your needs.">
+  
+  
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+  
+  <style>
+    /* ===== CSS Variables - Edit these to change the entire site's colors ===== */
+    :root {
+      --primary: #2563eb;
+      --secondary: #1e40af;
+      --accent: #f59e0b;
+      --text-dark: #111827;
+      --text-light: #6b7280;
+      --bg-light: #f9fafb;
+      --bg-white: #ffffff;
+      --font-heading: 'Inter', sans-serif;
+      --font-body: 'Inter', sans-serif;
+    }
+
+    /* ===== Reset & Base ===== */
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body { font-family: var(--font-body); color: var(--text-dark); line-height: 1.6; }
+    img { max-width: 100%; height: auto; }
+    a { text-decoration: none; color: inherit; }
+
+    /* ===== Container ===== */
+    .container { max-width: 1200px; margin: 0 auto; padding: 0 20px; }
+
+    /* ===== Navigation ===== */
+    .navbar { position: fixed; top: 0; left: 0; right: 0; background: #404040f2; backdrop-filter: blur(10px); z-index: 1000; border-bottom: 1px solid rgba(0,0,0,0.08); }
+    .navbar .container { display: flex; align-items: center; justify-content: space-between; height: 70px; }
+    .navbar .logo { font-family: var(--font-heading); font-weight: 700; font-size: 1.25rem; color: #ffffff; }
+    .nav-links { display: flex; gap: 24px; align-items: center; }
+    .nav-link { font-size: 0.875rem; font-weight: 500; color: #ffffff; transition: color 0.2s; }
+    .nav-link:hover { opacity: 0.75; }
+    .nav-cta { background: var(--primary); color: white; padding: 10px 24px; border-radius: 8px; font-weight: 600; font-size: 0.875rem; transition: transform 0.2s, box-shadow 0.2s; }
+    .nav-cta:hover { transform: translateY(-1px); box-shadow: 0 4px 12px rgba(37,99,235,0.3); }
+
+    /* ===== Dividers ===== */
+    .ciq-divider { line-height: 0; overflow: hidden; position: relative; }
+    .ciq-divider svg { display: block; width: 100%; }
+    @keyframes ciq-divider-sway { 0%,100%{transform:translateX(0)} 50%{transform:translateX(-30px)} }
+    @keyframes ciq-divider-pulse { 0%,100%{opacity:1} 50%{opacity:0.5} }
+    @keyframes ciq-divider-float { 0%,100%{transform:translateY(0)} 50%{transform:translateY(-10px)} }
+
+    /* ===== Hero ===== */
+    .hero { position: relative; min-height: 90vh; display: flex; align-items: center; background-size: cover; background-position: center; margin-top: 70px; overflow: hidden; }
+    .hero-overlay { position: absolute; inset: 0; background: rgba(0,0,0,0.6); }
+    .hero-video-bg { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; z-index: 0; }
+    .hero-content { position: relative; z-index: 1; color: white; max-width: 700px; text-align: center; margin: 0 auto; }
+    .hero h1 { font-family: var(--font-heading); font-size: clamp(2rem, 5vw, 3.5rem); font-weight: 800; line-height: 1.1; margin-bottom: 16px; }
+    .hero p { font-size: 1.125rem; opacity: 0.9; margin-bottom: 32px; line-height: 1.7; }
+    .btn-group { display: flex; gap: 12px; flex-wrap: wrap; justify-content: center; }
+    .btn-primary { background: var(--primary); color: white; padding: 14px 32px; border-radius: 8px; font-weight: 600; font-size: 1rem; border: none; cursor: pointer; transition: all 0.2s; display: inline-block; }
+    .btn-primary:hover { transform: translateY(-2px); box-shadow: 0 8px 24px rgba(37,99,235,0.3); }
+    .btn-secondary { background: transparent; color: white; padding: 14px 32px; border-radius: 8px; font-weight: 600; font-size: 1rem; border: 2px solid rgba(255,255,255,0.5); cursor: pointer; transition: all 0.2s; display: inline-block; }
+    .btn-secondary:hover { background: rgba(255,255,255,0.1); border-color: white; }
+
+    /* ===== Section Base ===== */
+    .section { padding: 80px 0; }
+    .section-header { text-align: center; max-width: 600px; margin: 0 auto 48px; }
+    .section-header h2 { font-family: var(--font-heading); font-size: 2rem; font-weight: 700; margin-bottom: 12px; }
+    .section-header p { color: var(--text-light); font-size: 1.0625rem; }
+    .bg-light { background: var(--bg-light); }
+
+    /* ===== Cards Grid ===== */
+    .cards-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 24px; }
+    .card { background: var(--card-bg, var(--bg-white)); border-radius: 12px; padding: 32px; border: 1px solid #e5e7eb; transition: transform 0.2s, box-shadow 0.2s; }
+    .card:hover { transform: translateY(-4px); box-shadow: 0 12px 32px rgba(0,0,0,0.08); }
+    .card h3 { font-family: var(--font-heading); font-size: 1.25rem; font-weight: 600; margin-bottom: 8px; }
+    .card p { color: var(--text-light); font-size: 0.9375rem; line-height: 1.6; }
+
+    /* ===== Trust Badges ===== */
+    .badges-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 24px; }
+    .badge-item { text-align: center; padding: 24px; }
+    .badge-icon { width: 48px; height: 48px; background: rgba(37,99,235,0.1); border-radius: 12px; display: flex; align-items: center; justify-content: center; margin: 0 auto 12px; font-size: 1.5rem; }
+    .badge-item h4 { font-family: var(--font-heading); font-weight: 600; margin-bottom: 4px; }
+    .badge-item p { color: var(--text-light); font-size: 0.875rem; }
+
+    /* ===== Testimonials ===== */
+    .testimonials-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 24px; }
+    .testimonial-card { background: var(--bg-white); border-radius: 12px; padding: 32px; border: 1px solid #e5e7eb; }
+    .stars { color: #f59e0b; font-size: 1.125rem; margin-bottom: 12px; }
+    .testimonial-card blockquote { font-style: italic; color: var(--text-dark); margin-bottom: 16px; line-height: 1.7; }
+    .testimonial-card cite { font-style: normal; font-weight: 600; color: var(--text-dark); }
+    .testimonial-card .location { color: var(--text-light); font-size: 0.875rem; }
+
+    /* ===== Gallery ===== */
+    .gallery-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 16px; }
+    .gallery-grid img { width: 100%; height: 250px; object-fit: cover; border-radius: 12px; transition: transform 0.3s; }
+    .gallery-grid img:hover { transform: scale(1.03); }
+
+    /* ===== Before & After ===== */
+    .ba-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(400px, 1fr)); gap: 24px; }
+    .ba-item { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+    .ba-item img { width: 100%; height: 200px; object-fit: cover; border-radius: 8px; }
+    .ba-label { text-align: center; font-weight: 600; font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.05em; color: var(--text-light); margin-top: 4px; }
+
+    /* ===== FAQ ===== */
+    .faq-list { max-width: 700px; margin: 0 auto; }
+    .faq-item { border-bottom: 1px solid #e5e7eb; }
+    .faq-question { width: 100%; text-align: left; padding: 20px 0; font-family: var(--font-heading); font-weight: 600; font-size: 1.0625rem; background: none; border: none; cursor: pointer; display: flex; justify-content: space-between; align-items: center; color: var(--text-dark); }
+    .faq-answer { padding: 0 0 20px; color: var(--text-light); line-height: 1.7; display: none; }
+    .faq-item.active .faq-answer { display: block; }
+    .faq-item.active .faq-arrow { transform: rotate(180deg); }
+    .faq-arrow { transition: transform 0.2s; }
+
+    /* ===== CTA Banner ===== */
+    .cta-banner { background: var(--primary); color: white; text-align: center; padding: 64px 20px; }
+    .cta-banner h2 { font-family: var(--font-heading); font-size: 2rem; font-weight: 700; margin-bottom: 12px; }
+    .cta-banner p { opacity: 0.9; margin-bottom: 24px; font-size: 1.0625rem; }
+    .btn-white { background: white; color: var(--primary); padding: 14px 32px; border-radius: 8px; font-weight: 600; border: none; cursor: pointer; transition: all 0.2s; display: inline-block; }
+    .btn-white:hover { transform: translateY(-2px); box-shadow: 0 8px 24px rgba(0,0,0,0.15); }
+
+    /* ===== Contact Form ===== */
+    .contact-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 48px; align-items: start; }
+    .form-group { margin-bottom: 16px; }
+    .form-group label { display: block; font-weight: 500; margin-bottom: 6px; font-size: 0.875rem; }
+    .form-group input, .form-group select, .form-group textarea { width: 100%; padding: 12px 16px; border: 1px solid #d1d5db; border-radius: 8px; font-size: 0.9375rem; font-family: var(--font-body); transition: border-color 0.2s; }
+    .form-group input:focus, .form-group select:focus, .form-group textarea:focus { outline: none; border-color: var(--primary); box-shadow: 0 0 0 3px rgba(37,99,235,0.1); }
+    .form-group textarea { resize: vertical; min-height: 100px; }
+    .contact-info h3 { font-family: var(--font-heading); font-size: 1.5rem; font-weight: 700; margin-bottom: 16px; }
+    .contact-info p { color: var(--text-light); margin-bottom: 24px; line-height: 1.7; }
+    .contact-detail { display: flex; align-items: center; gap: 12px; margin-bottom: 16px; font-size: 0.9375rem; }
+    .contact-detail-icon { width: 40px; height: 40px; background: rgba(37,99,235,0.1); border-radius: 8px; display: flex; align-items: center; justify-content: center; font-size: 1.125rem; }
+
+    /* ===== Pricing ===== */
+    .pricing-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 24px; }
+    .pricing-card { background: var(--bg-white); border-radius: 12px; padding: 32px; border: 1px solid #e5e7eb; text-align: center; position: relative; }
+    .pricing-card.highlighted { border-color: var(--primary); box-shadow: 0 8px 32px rgba(37,99,235,0.15); }
+    .pricing-card .popular-badge { position: absolute; top: -12px; left: 50%; transform: translateX(-50%); background: var(--primary); color: white; padding: 4px 16px; border-radius: 20px; font-size: 0.75rem; font-weight: 600; }
+    .pricing-card h3 { font-family: var(--font-heading); font-size: 1.25rem; font-weight: 600; margin-bottom: 8px; }
+    .pricing-card .price { font-family: var(--font-heading); font-size: 2.5rem; font-weight: 800; color: var(--primary); margin: 16px 0; }
+    .pricing-card .features { list-style: none; text-align: left; margin: 24px 0; }
+    .pricing-card .features li { padding: 8px 0; border-bottom: 1px solid #f3f4f6; color: var(--text-light); font-size: 0.9375rem; }
+    .pricing-card .features li::before { content: "✓ "; color: var(--primary); font-weight: 600; }
+
+    /* ===== About ===== */
+    .about-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 48px; align-items: center; }
+    .about-grid img { border-radius: 12px; width: 100%; height: 400px; object-fit: cover; }
+    .about-stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin-top: 24px; }
+    .stat-item { text-align: center; }
+    .stat-value { font-family: var(--font-heading); font-size: 1.75rem; font-weight: 800; color: var(--primary); }
+    .stat-label { color: var(--text-light); font-size: 0.8125rem; }
+
+    /* ===== Stats ===== */
+    .stats-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 24px; text-align: center; }
+    .stat-block .stat-number { font-family: var(--font-heading); font-size: 2.5rem; font-weight: 800; color: var(--primary); }
+    .stat-block .stat-text { color: var(--text-light); font-size: 0.9375rem; margin-top: 4px; }
+
+    /* ===== Footer ===== */
+    .footer { padding: 48px 0 24px; }
+    .footer-content { display: flex; justify-content: space-between; align-items: start; padding-bottom: 24px; flex-wrap: wrap; gap: 24px; }
+    .footer-info h3 { color: white; font-family: var(--font-heading); font-size: 1.25rem; margin-bottom: 8px; }
+    .footer-info a:hover { opacity: 0.8; }
+    .footer-links { display: flex; gap: 24px; flex-wrap: wrap; }
+    .footer-links a { font-size: 0.875rem; transition: opacity 0.2s; }
+    .footer-links a:hover { opacity: 0.8; }
+    .footer-bottom { text-align: center; padding-top: 24px; font-size: 0.8125rem; }
+
+    /* ===== Sticky CTA (Mobile) ===== */
+    .sticky-cta { display: none; position: fixed; bottom: 0; left: 0; right: 0; background: var(--primary); z-index: 999; padding: 12px 20px; text-align: center; box-shadow: 0 -4px 16px rgba(0,0,0,0.15); }
+    .sticky-cta a { color: white; font-weight: 700; font-size: 1rem; display: flex; align-items: center; justify-content: center; gap: 8px; }
+    .sticky-cta-dual { display: none; position: fixed; bottom: 0; left: 0; right: 0; z-index: 999; display: none; gap: 0; box-shadow: 0 -4px 16px rgba(0,0,0,0.15); }
+    .sticky-cta-dual .sticky-call { flex: 1; background: #16a34a; color: white; font-weight: 700; font-size: 0.9375rem; padding: 14px 8px; text-align: center; text-decoration: none; }
+    .sticky-cta-dual .sticky-quote { flex: 1; background: var(--primary); color: white; font-weight: 700; font-size: 0.9375rem; padding: 14px 8px; text-align: center; text-decoration: none; }
+
+    /* ===== Responsive ===== */
+    @media (max-width: 768px) {
+      .nav-links { display: none; }
+      .hero h1 { font-size: 1.8rem; }
+      .about-grid, .contact-grid { grid-template-columns: 1fr; }
+      .ba-grid { grid-template-columns: 1fr; }
+      .sticky-cta { display: block; }
+      .sticky-cta-dual { display: flex; }
+      .section { padding: 40px 0; }
+      .btn-primary, .btn-secondary, .btn-white, .nav-cta { min-height: 44px; }
+      body { font-size: 90%; }
+      
+    }
+
+    /* ===== Custom CSS ===== */
+    
+
+    /* ===== Animations ===== */
+    @media (prefers-reduced-motion: reduce) { [data-anim], [data-anim].anim-done { transition: none !important; animation: none !important; opacity: 1 !important; transform: none !important; } }
+
+    /* entrance base */
+    [data-anim] { will-change: transform, opacity, filter; }
+    [data-anim].anim-done { opacity: 1 !important; transform: none !important; filter: none !important; }
+
+    /* Fade group */
+    [data-anim="fade-up"]    { opacity:0; transform:translateY(40px);  transition:opacity var(--ad,0.6s) var(--ae,ease) var(--dl,0s),transform var(--ad,0.6s) var(--ae,ease) var(--dl,0s); }
+    [data-anim="fade-down"]  { opacity:0; transform:translateY(-40px); transition:opacity var(--ad,0.6s) var(--ae,ease) var(--dl,0s),transform var(--ad,0.6s) var(--ae,ease) var(--dl,0s); }
+    [data-anim="fade-left"]  { opacity:0; transform:translateX(40px);  transition:opacity var(--ad,0.6s) var(--ae,ease) var(--dl,0s),transform var(--ad,0.6s) var(--ae,ease) var(--dl,0s); }
+    [data-anim="fade-right"] { opacity:0; transform:translateX(-40px); transition:opacity var(--ad,0.6s) var(--ae,ease) var(--dl,0s),transform var(--ad,0.6s) var(--ae,ease) var(--dl,0s); }
+    [data-anim="fade-blur"]  { opacity:0; filter:blur(12px);           transition:opacity var(--ad,0.6s) var(--ae,ease) var(--dl,0s),filter var(--ad,0.6s) var(--ae,ease) var(--dl,0s); }
+    [data-anim="fade-scale"] { opacity:0; transform:scale(0.92);       transition:opacity var(--ad,0.6s) var(--ae,ease) var(--dl,0s),transform var(--ad,0.6s) var(--ae,ease) var(--dl,0s); }
+    [data-anim="fade-rotate"]{ opacity:0; transform:rotate(-6deg) scale(0.95); transition:opacity var(--ad,0.6s) var(--ae,ease) var(--dl,0s),transform var(--ad,0.6s) var(--ae,ease) var(--dl,0s); }
+
+    /* Slide group */
+    [data-anim="slide-up"]   { opacity:0; transform:translateY(80px);  transition:opacity var(--ad,0.6s) var(--ae,ease) var(--dl,0s),transform var(--ad,0.6s) var(--ae,ease) var(--dl,0s); }
+    [data-anim="slide-down"] { opacity:0; transform:translateY(-80px); transition:opacity var(--ad,0.6s) var(--ae,ease) var(--dl,0s),transform var(--ad,0.6s) var(--ae,ease) var(--dl,0s); }
+    [data-anim="slide-left"] { opacity:0; transform:translateX(80px);  transition:opacity var(--ad,0.6s) var(--ae,ease) var(--dl,0s),transform var(--ad,0.6s) var(--ae,ease) var(--dl,0s); }
+    [data-anim="slide-right"]{ opacity:0; transform:translateX(-80px); transition:opacity var(--ad,0.6s) var(--ae,ease) var(--dl,0s),transform var(--ad,0.6s) var(--ae,ease) var(--dl,0s); }
+    [data-anim="slide-fade"] { opacity:0; transform:translateY(50px);  transition:opacity var(--ad,0.6s) var(--ae,ease) var(--dl,0s),transform var(--ad,0.6s) var(--ae,ease) var(--dl,0s); }
+    [data-anim="slide-blur"] { opacity:0; transform:translateY(50px); filter:blur(8px); transition:opacity var(--ad,0.6s) var(--ae,ease) var(--dl,0s),transform var(--ad,0.6s) var(--ae,ease) var(--dl,0s),filter var(--ad,0.6s) var(--ae,ease) var(--dl,0s); }
+
+    /* Zoom group */
+    [data-anim="zoom-in"]     { opacity:0; transform:scale(0.82); transition:opacity var(--ad,0.6s) var(--ae,ease) var(--dl,0s),transform var(--ad,0.6s) var(--ae,ease) var(--dl,0s); }
+    [data-anim="zoom-out"]    { opacity:0; transform:scale(1.18); transition:opacity var(--ad,0.6s) var(--ae,ease) var(--dl,0s),transform var(--ad,0.6s) var(--ae,ease) var(--dl,0s); }
+    [data-anim="zoom-rotate"] { opacity:0; transform:scale(0.85) rotate(8deg); transition:opacity var(--ad,0.6s) var(--ae,ease) var(--dl,0s),transform var(--ad,0.6s) var(--ae,ease) var(--dl,0s); }
+    [data-anim="zoom-fade"]   { opacity:0; transform:scale(0.9); filter:blur(6px); transition:opacity var(--ad,0.6s) var(--ae,ease) var(--dl,0s),transform var(--ad,0.6s) var(--ae,ease) var(--dl,0s),filter var(--ad,0.6s) var(--ae,ease) var(--dl,0s); }
+    [data-anim="pop-in"]      { opacity:0; transform:scale(0.75); transition:opacity var(--ad,0.6s) cubic-bezier(0.34,1.56,0.64,1) var(--dl,0s),transform var(--ad,0.6s) cubic-bezier(0.34,1.56,0.64,1) var(--dl,0s); }
+    [data-anim="elastic-pop"] { opacity:0; transform:scale(0.6);  transition:opacity var(--ad,0.6s) cubic-bezier(0.34,1.8,0.64,1) var(--dl,0s),transform var(--ad,0.6s) cubic-bezier(0.34,1.8,0.64,1) var(--dl,0s); }
+
+    /* Rotate group */
+    [data-anim="rotate-in"]   { opacity:0; transform:rotate(-12deg) scale(0.9); transition:opacity var(--ad,0.6s) var(--ae,ease) var(--dl,0s),transform var(--ad,0.6s) var(--ae,ease) var(--dl,0s); }
+    [data-anim="rotate-left"] { opacity:0; transform:rotate(-20deg); transition:opacity var(--ad,0.6s) var(--ae,ease) var(--dl,0s),transform var(--ad,0.6s) var(--ae,ease) var(--dl,0s); }
+    [data-anim="rotate-right"]{ opacity:0; transform:rotate(20deg);  transition:opacity var(--ad,0.6s) var(--ae,ease) var(--dl,0s),transform var(--ad,0.6s) var(--ae,ease) var(--dl,0s); }
+    [data-anim="spin-in"]     { opacity:0; transform:rotate(-360deg) scale(0.5); transition:opacity var(--ad,0.8s) var(--ae,ease) var(--dl,0s),transform var(--ad,0.8s) var(--ae,ease) var(--dl,0s); }
+    [data-anim="flip-h"]      { opacity:0; transform:perspective(600px) rotateY(60deg);  transition:opacity var(--ad,0.6s) var(--ae,ease) var(--dl,0s),transform var(--ad,0.6s) var(--ae,ease) var(--dl,0s); }
+    [data-anim="flip-v"]      { opacity:0; transform:perspective(600px) rotateX(60deg);  transition:opacity var(--ad,0.6s) var(--ae,ease) var(--dl,0s),transform var(--ad,0.6s) var(--ae,ease) var(--dl,0s); }
+
+    /* Premium group */
+    [data-anim="blur-reveal"]   { opacity:0; filter:blur(20px); transition:opacity var(--ad,0.7s) var(--ae,ease) var(--dl,0s),filter var(--ad,0.7s) var(--ae,ease) var(--dl,0s); }
+    [data-anim="stretch-in"]    { opacity:0; transform:scaleX(0.4) scaleY(1.2); transition:opacity var(--ad,0.6s) var(--ae,ease) var(--dl,0s),transform var(--ad,0.6s) var(--ae,ease) var(--dl,0s); }
+    [data-anim="wave-in"]       { opacity:0; transform:translateY(30px) skewY(3deg); transition:opacity var(--ad,0.6s) var(--ae,ease) var(--dl,0s),transform var(--ad,0.6s) var(--ae,ease) var(--dl,0s); }
+    [data-anim="float-in"]      { opacity:0; transform:translateY(20px); transition:opacity var(--ad,0.8s) ease var(--dl,0s),transform var(--ad,0.8s) ease var(--dl,0s); animation: ciq-float 4s ease-in-out infinite; }
+    [data-anim="float-in"].anim-done { opacity:1; }
+    [data-anim="rise-in"]       { opacity:0; transform:translateY(60px) scale(0.96); filter:blur(4px); transition:opacity var(--ad,0.7s) var(--ae,ease) var(--dl,0s),transform var(--ad,0.7s) var(--ae,ease) var(--dl,0s),filter var(--ad,0.7s) var(--ae,ease) var(--dl,0s); }
+    [data-anim="swipe-reveal"]  { opacity:0; clip-path:inset(0 100% 0 0); transition:opacity var(--ad,0.6s) var(--ae,ease) var(--dl,0s),clip-path var(--ad,0.6s) var(--ae,ease) var(--dl,0s); }
+    [data-anim="swipe-reveal"].anim-done { clip-path:inset(0 0% 0 0); opacity:1; }
+
+    @keyframes ciq-float { 0%,100%{transform:translateY(0)} 50%{transform:translateY(-8px)} }
+
+    /* ── Hover effects ──────────────────────────────────────── */
+    [data-hover] { transition: transform 0.25s ease, box-shadow 0.25s ease, filter 0.25s ease; }
+    [data-hover="lift"]:hover          { transform: translateY(-6px); box-shadow: 0 16px 40px rgba(0,0,0,0.12); }
+    [data-hover="scale"]:hover         { transform: scale(1.04); }
+    [data-hover="scale-down"]:hover    { transform: scale(0.96); }
+    [data-hover="glow"]:hover          { box-shadow: 0 8px 32px var(--glow-color,rgba(37,99,235,0.4)); }
+    [data-hover="pulse-glow"]          { animation: ciq-pulse-glow 2.5s ease-in-out infinite; }
+    @keyframes ciq-pulse-glow { 0%,100%{box-shadow:0 0 0 0 var(--glow-color,rgba(37,99,235,0))} 50%{box-shadow:0 0 24px 8px var(--glow-color,rgba(37,99,235,0.3))} }
+    [data-hover="neon-glow"]:hover     { box-shadow: 0 0 8px var(--glow-color,#3b82f6), 0 0 24px var(--glow-color,#3b82f6), 0 0 48px var(--glow-color,#3b82f6); }
+    [data-hover="shake"]:hover         { animation: ciq-shake 0.4s ease; }
+    @keyframes ciq-shake { 0%,100%{transform:translateX(0)} 20%{transform:translateX(-6px)} 40%{transform:translateX(6px)} 60%{transform:translateX(-4px)} 80%{transform:translateX(4px)} }
+    [data-hover="bounce"]:hover        { animation: ciq-bounce 0.5s cubic-bezier(0.34,1.56,0.64,1); }
+    @keyframes ciq-bounce { 0%{transform:scale(1)} 40%{transform:scale(1.08)} 70%{transform:scale(0.97)} 100%{transform:scale(1)} }
+    [data-hover="float"]               { animation: ciq-float 3s ease-in-out infinite; }
+    [data-hover="wiggle"]:hover        { animation: ciq-wiggle 0.5s ease; }
+    @keyframes ciq-wiggle { 0%,100%{transform:rotate(0)} 25%{transform:rotate(-4deg)} 75%{transform:rotate(4deg)} }
+    [data-hover="depth-shadow"]:hover  { transform: translateY(-4px) translateZ(0); box-shadow: 0 20px 60px rgba(0,0,0,0.2); }
+    [data-hover="hover-blur"]:hover    { filter: blur(2px) brightness(0.9); }
+    [data-hover="ripple"]              { overflow: hidden; position: relative; }
+    [data-hover="border-sweep"]        { position:relative; overflow:hidden; }
+    [data-hover="border-sweep"]::before { content:''; position:absolute; inset:0; border:2px solid transparent; border-radius:inherit; background:linear-gradient(var(--primary),var(--primary)) padding-box,linear-gradient(90deg,transparent,var(--primary),transparent) border-box; opacity:0; transition:opacity 0.3s ease; }
+    [data-hover="border-sweep"]:hover::before { opacity:1; }
+    [data-hover="shine-sweep"]         { position:relative; overflow:hidden; }
+    [data-hover="shine-sweep"]::after  { content:''; position:absolute; top:-50%; left:-75%; width:50%; height:200%; background:linear-gradient(90deg,transparent,rgba(255,255,255,0.3),transparent); transform:skewX(-20deg); transition:left 0.5s ease; }
+    [data-hover="shine-sweep"]:hover::after { left:125%; }
+    [data-hover="3d-tilt"]             { transform-style: preserve-3d; transition: transform 0.15s ease; }
+    [data-hover="magnetic"]            { transition: transform 0.15s ease; }
+  </style>
+</head>
+<body>
+  
+
+  <!-- Navigation -->
+  <nav class="navbar">
+    <div class="container">
+      <a href="#" class="logo" style="display:flex;align-items:center;gap:10px;"><img src="https://base44.app/api/apps/6a0344a36347224b2f754762/files/mp/public/6a0344a36347224b2f754762/2e45d4c8a_IMG_2730.png" alt="Newcastle Roofing" style="height:60px;max-width:200px;object-fit:contain;"><span style="font-family:var(--font-heading);font-weight:600;font-size:0.9rem;color:#ffffff">Newcastle Roofing</span></a>
+      <div class="nav-links">
+    <a href="#hero" class="nav-link">Home</a>
+    <a href="#services" class="nav-link">Services</a>
+    <a href="#about" class="nav-link">About</a>
+    <a href="#testimonials" class="nav-link">Reviews</a>
+    <a href="#contact" class="nav-link">Contact</a>
+        <a href="#contact" class="nav-cta">Get Quote</a>
+      </div>
+    </div>
+  </nav>
+
+
+  <!-- Hero Section -->
+  <section id="hero" class="hero" data-anim="pop-in" data-dm="false" data-dt="false" data-once="true" data-thresh="0.1" style="background-image: url('https://base44.app/api/apps/6a0344a36347224b2f754762/files/mp/public/6a0344a36347224b2f754762/6ef2481eb_IMG_0136.jpeg');background-size: cover;background-position: center;background-color:bg-white;color:text-gray-900;--dl:0s;--ad:600ms;--ae:ease;" data-cursor="neon-glow" data-cursor-color="#3b82f6" data-cursor-size="40" data-cursor-blur="40" data-cursor-opacity="20">
+    
+    <div class="hero-overlay" style="opacity: 0.8"></div>
+    <div class="container">
+      <div class="hero-content">
+        <h1>Reliable Roofing Solutions in Calgary</h1>
+        <p>Transforming roofs with quality and care for homes and businesses.</p>
+        <div class="btn-group">
+          <a href="#contact" class="btn-primary">Get Your Free Quote</a>
+          <a href="tel:4035858762" class="btn-secondary">Call Now</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- Divider -->
+  <div class="ciq-divider" style="background:#0080ff;height:20px;">
+    <svg viewBox="0 0 1200 120" preserveAspectRatio="none" style="width:100%;height:100%;animation:ciq-divider-pulse 2s ease-in-out infinite;" xmlns="http://www.w3.org/2000/svg">
+      <path d="M0,60 C150,120 350,0 600,60 C850,120 1050,0 1200,60 L1200,120 L0,120 Z" fill="#919191"/>
+    </svg>
+  </div>
+
+
+  <!-- Services Section -->
+  <section id="services" class="section" data-anim="slide-right" data-dm="false" data-dt="false" data-once="true" data-thresh="0.1" style="background-color:#919191;color:#000000;--card-bg:#ababab;--dl:0s;--ad:600ms;--ae:ease;" data-cursor="glass" data-cursor-color="#3b82f6" data-cursor-size="40" data-cursor-blur="60" data-cursor-opacity="40">
+    <div class="container">
+      <div class="section-header">
+        <h2>Our Services</h2>
+        <p>We offer a wide range of professional services</p>
+      </div>
+      <div class="cards-grid">
+        
+        <div class="card" data-hover="3d-tilt">
+          <h3>Residential Roofing</h3>
+          <p>Protect your home with our premium residential roofing services. We use high-quality materials to ensure your roof withstands the test of time while enhancing your home's curb appeal.</p>
+        </div>
+        <div class="card" data-hover="3d-tilt">
+          <h3>Commercial Roofing</h3>
+          <p>Our commercial roofing solutions are tailored to meet the unique needs of businesses. With our expertise, you can ensure a durable roof that supports your business operations without disruptions.</p>
+        </div>
+        <div class="card" data-hover="3d-tilt">
+          <h3>Roof Repair Services</h3>
+          <p>Is your roof showing signs of wear and tear? Our roof repair services are quick and efficient, resolving issues before they escalate and ensuring your building remains safe and dry.</p>
+        </div>
+        <div class="card" data-hover="3d-tilt">
+          <h3>Roof Maintenance Programs</h3>
+          <p>Stay ahead of costly repairs with our customized roof maintenance programs. We conduct thorough inspections and maintenance to extend the life of your roof.</p>
+        </div>
+        <div class="card" data-hover="3d-tilt">
+          <h3>Emergency Roofing Services</h3>
+          <p>Roofing emergencies can happen at any time. Our emergency roofing services are available 24/7, providing immediate assistance to safeguard your property.</p>
+        </div>
+        <div class="card" data-hover="3d-tilt">
+          <h3>Roof Replacement</h3>
+          <p>When repairs aren't enough, we offer comprehensive roof replacement services. We help you choose the best roofing material and ensure flawless installation.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- Divider -->
+  <div class="ciq-divider" style="background:#0080ff;height:20px;">
+    <svg viewBox="0 0 1200 120" preserveAspectRatio="none" style="width:100%;height:100%;animation:ciq-divider-pulse 2s ease-in-out infinite;" xmlns="http://www.w3.org/2000/svg">
+      <path d="M0,60 C150,120 350,0 600,60 C850,120 1050,0 1200,60 L1200,120 L0,120 Z" fill="#919191"/>
+    </svg>
+  </div>
+
+
+  <!-- Trust Badges -->
+  <section class="section" data-anim="fade-right" data-dm="false" data-dt="false" data-once="true" data-thresh="0.1" style="background-color:#c2c2c2;color:#000000;--dl:0s;--ad:600ms;--ae:ease;">
+    <div class="container">
+      <div class="section-header">
+        <h2>Why Choose Us</h2>
+      </div>
+      <div class="badges-grid">
+        
+        <div class="badge-item">
+          <div class="badge-icon">⭐</div>
+          <h4>Licensed & Insured</h4>
+          <p>We are fully licensed and insured, ensuring your peace of mind when choosing us for your roofing needs.</p>
+        </div>
+        <div class="badge-item">
+          <div class="badge-icon">⭐</div>
+          <h4>Certified Professionals</h4>
+          <p>Our team consists of trained and certified roofing professionals committed to high standards of quality and safety.</p>
+        </div>
+        <div class="badge-item">
+          <div class="badge-icon">⭐</div>
+          <h4>Customer Satisfaction Guaranteed</h4>
+          <p>We strive for complete customer satisfaction, ensuring that every project meets your expectations.</p>
+        </div>
+        <div class="badge-item">
+          <div class="badge-icon">⭐</div>
+          <h4>Quality Materials</h4>
+          <p>We use only the finest materials to guarantee durability and longevity for all our roofing projects.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- Divider -->
+  <div class="ciq-divider" style="background:#0080ff;height:20px;">
+    <svg viewBox="0 0 1200 120" preserveAspectRatio="none" style="width:100%;height:100%;animation:ciq-divider-pulse 2s ease-in-out infinite;" xmlns="http://www.w3.org/2000/svg">
+      <path d="M0,60 C150,120 350,0 600,60 C850,120 1050,0 1200,60 L1200,120 L0,120 Z" fill="#919191"/>
+    </svg>
+  </div>
+
+
+  <!-- Before & After Section -->
+  <section id="before-after" class="section" data-anim="pop-in" data-dm="false" data-dt="false" data-once="true" data-thresh="0.1" style="background-color:#404040;color:#ffffff;--card-bg:#8c8c8c;--dl:0s;--ad:600ms;--ae:ease;">
+    <div class="container">
+      <div class="section-header">
+        <h2>Before & After</h2>
+        <p>See the difference we make</p>
+      </div>
+      <div class="ba-grid">
+        
+        <div class="ba-item">
+          <div><img src="https://i.postimg.cc/wMh8fkxt/IMG-2775.jpg" alt="Before"><div class="ba-label">Before</div></div>
+          <div><img src="https://i.postimg.cc/d1hJBdyM/modern-roofing-materials-variety-house.jpg" alt="After"><div class="ba-label">After</div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- Divider -->
+  <div class="ciq-divider" style="background:#0080ff;height:20px;">
+    <svg viewBox="0 0 1200 120" preserveAspectRatio="none" style="width:100%;height:100%;animation:ciq-divider-pulse 2s ease-in-out infinite;" xmlns="http://www.w3.org/2000/svg">
+      <path d="M0,60 C150,120 350,0 600,60 C850,120 1050,0 1200,60 L1200,120 L0,120 Z" fill="#919191"/>
+    </svg>
+  </div>
+
+
+  <!-- Testimonials Section -->
+  <section id="testimonials" class="section" data-anim="blur-reveal" data-dm="false" data-dt="false" data-once="true" data-thresh="0.1" style="background-color:#404040;color:#ffffff;--dl:0s;--ad:600ms;--ae:ease;">
+    <div class="container">
+      <div class="section-header">
+        <h2>What Our Clients Say</h2>
+      </div>
+      <div class="testimonials-grid">
+        
+        <div class="testimonial-card" data-hover="3d-tilt">
+          <div class="stars">★★★★★</div>
+          <blockquote>"Newcastle Roofing did an amazing job on my roof. Their team was professional, efficient, and really took the time to explain the process."</blockquote>
+          <cite>John D.</cite>
+          <div class="location">Calgary</div>
+        </div>
+        <div class="testimonial-card" data-hover="3d-tilt">
+          <div class="stars">★★★★</div>
+          <blockquote>"I highly recommend Newcastle Roofing! Their attention to detail and quality work made all the difference in my roofing project."</blockquote>
+          <cite>Marie L.</cite>
+          <div class="location">Calgary</div>
+        </div>
+        <div class="testimonial-card" data-hover="3d-tilt">
+          <div class="stars">★★★★</div>
+          <blockquote>"After my roof was damaged in a storm, their emergency team responded quickly and fixed everything in no time. Very grateful!"</blockquote>
+          <cite>Paul S.</cite>
+          <div class="location">Calgary</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- Divider -->
+  <div class="ciq-divider" style="background:#0080ff;height:20px;">
+    <svg viewBox="0 0 1200 120" preserveAspectRatio="none" style="width:100%;height:100%;animation:ciq-divider-pulse 2s ease-in-out infinite;" xmlns="http://www.w3.org/2000/svg">
+      <path d="M0,60 C150,120 350,0 600,60 C850,120 1050,0 1200,60 L1200,120 L0,120 Z" fill="#919191"/>
+    </svg>
+  </div>
+
+
+  <!-- Gallery Section -->
+  <section id="gallery" class="section" data-anim="pop-in" data-dm="false" data-dt="false" data-once="true" data-thresh="0.1" style="background-color:#404040;color:#ffffff;--dl:0s;--ad:600ms;--ae:ease;" data-cursor="glass" data-cursor-color="#3b82f6" data-cursor-size="40" data-cursor-blur="60" data-cursor-opacity="40">
+    <div class="container">
+      <div class="section-header">
+        <h2>Our Work</h2>
+        <p>See our latest projects</p>
+      </div>
+      <div class="gallery-grid">
+        <div style="overflow:hidden;border-radius:12px;" data-hover="3d-tilt"><img src="https://i.postimg.cc/HkKLxRP2/IMG-1090.jpg" alt="Project 1" style="width:100%;height:250px;object-fit:cover;display:block;border-radius:0;transition:transform 0.3s;"></div>
+        <div style="overflow:hidden;border-radius:12px;" data-hover="3d-tilt"><img src="https://i.postimg.cc/QdPMtwnm/IMG-1334.jpg" alt="Project 2" style="width:100%;height:250px;object-fit:cover;display:block;border-radius:0;transition:transform 0.3s;"></div>
+        <div style="overflow:hidden;border-radius:12px;" data-hover="3d-tilt"><img src="https://i.postimg.cc/8z3C59n6/IMG-2743-(1).jpg" alt="Project 3" style="width:100%;height:250px;object-fit:cover;display:block;border-radius:0;transition:transform 0.3s;"></div>
+        <div style="overflow:hidden;border-radius:12px;" data-hover="3d-tilt"><img src="https://i.postimg.cc/FHqKR8n3/IMG-2851-(1).jpg" alt="Project 4" style="width:100%;height:250px;object-fit:cover;display:block;border-radius:0;transition:transform 0.3s;"></div>
+        <div style="overflow:hidden;border-radius:12px;" data-hover="3d-tilt"><img src="https://i.postimg.cc/sg82Xq05/IMG-2854.jpg" alt="Project 5" style="width:100%;height:250px;object-fit:cover;display:block;border-radius:0;transition:transform 0.3s;"></div>
+        <div style="overflow:hidden;border-radius:12px;" data-hover="3d-tilt"><img src="https://i.postimg.cc/VkTN6pHq/IMG-2862.jpg" alt="Project 6" style="width:100%;height:250px;object-fit:cover;display:block;border-radius:0;transition:transform 0.3s;"></div>
+        <div style="overflow:hidden;border-radius:12px;" data-hover="3d-tilt"><img src="https://i.postimg.cc/KvYs3Jqx/80118119262-A3E83594-39C4-49C2-A05D-ED864B1F2471.jpg" alt="Project 7" style="width:100%;height:250px;object-fit:cover;display:block;border-radius:0;transition:transform 0.3s;"></div>
+        <div style="overflow:hidden;border-radius:12px;" data-hover="3d-tilt"><img src="https://i.postimg.cc/15zYVJC9/IMG-2952.jpg" alt="Project 8" style="width:100%;height:250px;object-fit:cover;display:block;border-radius:0;transition:transform 0.3s;"></div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- Divider -->
+  <div class="ciq-divider" style="background:#0080ff;height:20px;">
+    <svg viewBox="0 0 1200 120" preserveAspectRatio="none" style="width:100%;height:100%;animation:ciq-divider-pulse 2s ease-in-out infinite;" xmlns="http://www.w3.org/2000/svg">
+      <path d="M0,60 C150,120 350,0 600,60 C850,120 1050,0 1200,60 L1200,120 L0,120 Z" fill="#919191"/>
+    </svg>
+  </div>
+
+
+  <!-- FAQ Section -->
+  <section id="faq" class="section" data-anim="slide-right" data-dm="false" data-dt="false" data-once="true" data-thresh="0.1" style="background-color:#404040;color:#ffffff;--dl:0s;--ad:600ms;--ae:ease;" data-cursor="glass" data-cursor-color="#3b82f6" data-cursor-size="40" data-cursor-blur="60" data-cursor-opacity="40">
+    <div class="container">
+      <div class="section-header">
+        <h2>Frequently Asked Questions</h2>
+      </div>
+      <div class="faq-list">
+        
+        <div class="faq-item">
+          <button class="faq-question">How do I know if I need a roof replacement? <span class="faq-arrow">▼</span></button>
+          <div class="faq-answer">If your roof is over 20 years old, has significant wear, or shows signs of leaks, it may be time for a replacement. Our experts can provide a thorough inspection to help you decide.</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question">What types of roofing materials do you offer? <span class="faq-arrow">▼</span></button>
+          <div class="faq-answer">We offer a range of roofing materials including asphalt shingles, metal roofing, and flat roofing solutions, catering to both residential and commercial needs.</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question">Do you provide warranties on your services? <span class="faq-arrow">▼</span></button>
+          <div class="faq-answer">Yes, we offer warranties on both materials and labor, ensuring peace of mind for our clients.</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question">How can I schedule a free consultation? <span class="faq-arrow">▼</span></button>
+          <div class="faq-answer">Simply call us at 403-585-8762 or email us at Newcastelroofingltd@gmail.com to set up your free consultation today!</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- Divider -->
+  <div class="ciq-divider" style="background:#0080ff;height:20px;">
+    <svg viewBox="0 0 1200 120" preserveAspectRatio="none" style="width:100%;height:100%;animation:ciq-divider-pulse 2s ease-in-out infinite;" xmlns="http://www.w3.org/2000/svg">
+      <path d="M0,60 C150,120 350,0 600,60 C850,120 1050,0 1200,60 L1200,120 L0,120 Z" fill="#919191"/>
+    </svg>
+  </div>
+
+
+  <!-- Contact Section -->
+  <section id="contact" class="section" data-anim="pop-in" data-dm="false" data-dt="false" data-once="true" data-thresh="0.1" style="background-color:#404040;color:#ffffff;--dl:0s;--ad:600ms;--ae:ease;">
+    <div class="container">
+      <div class="section-header">
+        <h2>Get In Touch</h2>
+        <p>Ready to get started? Fill out the form below.</p>
+      </div>
+      <div class="contact-grid">
+        <form onsubmit="alert('Form submitted! Thank you.'); return false;">
+          
+          <div class="form-group">
+            <label for="name">Full Name *</label>
+            <input type="text" id="name" name="name" placeholder="Your name" required>
+          </div>
+          <div class="form-group">
+            <label for="phone">Phone Number *</label>
+            <input type="tel" id="phone" name="phone" placeholder="(555) 123-4567" required>
+          </div>
+          <div class="form-group">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" placeholder="your@email.com" >
+          </div>
+          <div class="form-group">
+            <label for="service">Service Needed</label>
+            <input type="select" id="service" name="service" placeholder="Select a service" >
+          </div>
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" placeholder="Tell us about your project" ></textarea>
+          </div>
+          <button type="submit" class="btn-primary" style="width:100%;">Submit</button>
+        </form>
+        <div class="contact-info">
+          <h3>Contact Information</h3>
+          <p>Ready to get started? Fill out the form below.</p>
+          <div class="contact-detail"><div class="contact-detail-icon">📞</div><a href="tel:4035858762">4035858762</a></div>
+          <div class="contact-detail"><div class="contact-detail-icon">✉️</div><a href="mailto:Newcastelroofingltd@gmail.com">Newcastelroofingltd@gmail.com</a></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- Footer Section -->
+  <footer class="footer" style="background:#111827;color:#9ca3af;">
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-info">
+          <img src="https://base44.app/api/apps/6a0344a36347224b2f754762/files/mp/public/6a0344a36347224b2f754762/9ecfc6f3d_IMG_2730.png" alt="Newcastle Roofing" style="height:88px;max-width:220px;object-fit:contain;margin-bottom:12px;display:block;">
+          <p style="color:#9ca3af;font-size:0.875rem;margin-bottom:12px;">Newcastle Roofing | Your Trusted Roofing Experts</p>
+          <p style="color:#9ca3af;font-size:0.875rem;">📍 Calgary + Surrounding Areas</p>
+          <p style="margin-top:8px;">📞 <a href="tel:4035858762" style="color:#9ca3af;">4035858762</a></p>
+          <p>✉️ <a href="mailto:Newcastelroofingltd@gmail.com" style="color:#9ca3af;">Newcastelroofingltd@gmail.com</a></p>
+          
+        </div>
+        <div class="footer-links">
+          <a href="#hero" style="color:#9ca3af;">Home</a>
+          <a href="#services" style="color:#9ca3af;">Services</a>
+          <a href="#about" style="color:#9ca3af;">About</a>
+          <a href="#testimonials" style="color:#9ca3af;">Reviews</a>
+          <a href="#contact" style="color:#9ca3af;">Contact</a>
+        </div>
+      </div>
+      <div class="footer-bottom" style="border-top:1px solid rgba(255,255,255,0.08);">
+        <p>© 2026 Newcastle Roofing. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Sticky Mobile CTAs -->
+  
+  <div class="sticky-cta-dual" style="display:none;">
+    <a href="tel:4035858762" class="sticky-call">📞 Call Now</a>
+    <a href="#contact" class="sticky-quote">Get Free Quote →</a>
+  </div>
+  <script>if(window.innerWidth<768)document.querySelector('.sticky-cta-dual').style.display='flex';</script>
+  
+  <!-- ConvertIQ Analytics -->
+  <script>
+  (function() {
+    var wid = "6a04e35a917f601e810fc7cf";
+    var vid = localStorage.getItem('ciq_vid') || 'v_' + Math.random().toString(36).substr(2, 9);
+    localStorage.setItem('ciq_vid', vid);
+    var sid = 's_' + Math.random().toString(36).substr(2, 9);
+    var params = new URLSearchParams(window.location.search);
+    var base = "https://base44.com"; // placeholder - not a real endpoint in static export
+    function track(type, extra) {
+      // Analytics data object — integrate with your preferred analytics tool
+      var data = { wid: wid, vid: vid, sid: sid, type: type, url: window.location.href,
+        src: params.get('utm_source') || document.referrer.split('/')[2] || 'direct',
+        medium: params.get('utm_medium') || '', campaign: params.get('utm_campaign') || '',
+        ts: Date.now() };
+      if (extra) Object.assign(data, extra);
+      // Push to dataLayer if GTM present
+      if (window.dataLayer) window.dataLayer.push({ event: 'ciq_' + type, ...data });
+    }
+    // Page view
+    track('page_view');
+    // CTA clicks
+    document.addEventListener('click', function(e) {
+      var btn = e.target.closest('a[href^="tel:"], a.btn-primary, .nav-cta, a.btn-white, .sticky-cta a');
+      if (!btn) return;
+      var href = btn.getAttribute('href') || '';
+      if (href.startsWith('tel:')) track('phone_click', { value: href });
+      else track('cta_click', { element_id: btn.id || btn.className.split(' ')[0] });
+    });
+    // Scroll depth
+    var depths = [25, 50, 75, 100];
+    window.addEventListener('scroll', function() {
+      var pct = Math.round((window.scrollY + window.innerHeight) / document.body.scrollHeight * 100);
+      depths = depths.filter(d => { if (pct >= d) { track('scroll_depth', { scroll_percent: d }); return false; } return true; });
+    }, { passive: true });
+    // Time on page
+    var startTime = Date.now();
+    window.addEventListener('beforeunload', function() {
+      track('time_on_page', { time_seconds: Math.round((Date.now() - startTime) / 1000) });
+    });
+    // Calendly
+    window.addEventListener('message', function(e) {
+      if (e.data && e.data.event === 'calendly.event_scheduled') track('calendly_click');
+    });
+    // Typeform
+    window.addEventListener('message', function(e) {
+      if (!e.data) return;
+      if (typeof e.data === 'string') {
+        try { var d = JSON.parse(e.data); if (d.type === 'form-ready') track('typeform_open'); if (d.type === 'form-submit') track('typeform_submit'); } catch(ex) {}
+      }
+    });
+  })();
+  </script>
+
+  <!-- FAQ Toggle Script -->
+  <script>
+    document.querySelectorAll('.faq-question').forEach(btn => {
+      btn.addEventListener('click', () => {
+        btn.parentElement.classList.toggle('active');
+      });
+    });
+  </script>
+
+  <!-- CIQ Premium Animation Engine v2 -->
+  <script>
+  (function() {
+    var W = window, D = document;
+    var isMobile = W.innerWidth < 768;
+    var isTablet = W.innerWidth < 1024 && W.innerWidth >= 768;
+    var prefersReducedMotion = W.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+    // ── Entrance Animations ──────────────────────────────────
+    function initEntrance() {
+      if (prefersReducedMotion) {
+        D.querySelectorAll('[data-anim]').forEach(function(el) { el.classList.add('anim-done'); });
+        return;
+      }
+      var els = D.querySelectorAll('[data-anim]');
+      els.forEach(function(el) { void el.offsetHeight; }); // force reflow
+
+      els.forEach(function(el) {
+        var dm = el.getAttribute('data-dm') === 'true';
+        var dt = el.getAttribute('data-dt') === 'true';
+        var once = el.getAttribute('data-once') !== 'false';
+        var thresh = parseFloat(el.getAttribute('data-thresh')) || 0.1;
+
+        if ((dm && isMobile) || (dt && isTablet)) {
+          el.classList.add('anim-done'); return;
+        }
+
+        var obs = new IntersectionObserver(function(entries) {
+          entries.forEach(function(e) {
+            if (e.isIntersecting) {
+              requestAnimationFrame(function() {
+                requestAnimationFrame(function() { e.target.classList.add('anim-done'); });
+              });
+              if (once) obs.unobserve(e.target);
+            } else if (!once) {
+              e.target.classList.remove('anim-done');
+            }
+          });
+        }, { threshold: thresh });
+        obs.observe(el);
+      });
+    }
+
+    // ── Hover: 3D Tilt ───────────────────────────────────────
+    function initTilt() {
+      D.querySelectorAll('[data-hover="3d-tilt"]').forEach(function(el) {
+        el.addEventListener('mousemove', function(e) {
+          var r = el.getBoundingClientRect();
+          var x = ((e.clientY - r.top) / r.height - 0.5) * 18;
+          var y = ((e.clientX - r.left) / r.width - 0.5) * -18;
+          el.style.transform = 'perspective(700px) rotateX('+x+'deg) rotateY('+y+'deg) scale(1.02)';
+        });
+        el.addEventListener('mouseleave', function() { el.style.transform = ''; });
+      });
+    }
+
+    // ── Hover: Magnetic ──────────────────────────────────────
+    function initMagnetic() {
+      D.querySelectorAll('[data-hover="magnetic"]').forEach(function(el) {
+        el.addEventListener('mousemove', function(e) {
+          var r = el.getBoundingClientRect();
+          var dx = (e.clientX - (r.left + r.width/2)) * 0.35;
+          var dy = (e.clientY - (r.top + r.height/2)) * 0.35;
+          el.style.transform = 'translate('+dx+'px,'+dy+'px)';
+        });
+        el.addEventListener('mouseleave', function() { el.style.transform = ''; });
+      });
+    }
+
+    // ── Hover: Ripple ────────────────────────────────────────
+    function initRipple() {
+      D.querySelectorAll('[data-hover="ripple"]').forEach(function(el) {
+        el.addEventListener('click', function(e) {
+          var r = el.getBoundingClientRect();
+          var rp = D.createElement('span');
+          var size = Math.max(r.width, r.height) * 2;
+          rp.style.cssText = 'position:absolute;border-radius:50%;background:rgba(255,255,255,0.35);width:'+size+'px;height:'+size+'px;top:'+(e.clientY-r.top-size/2)+'px;left:'+(e.clientX-r.left-size/2)+'px;transform:scale(0);animation:ciq-ripple 0.6s ease-out forwards;pointer-events:none;';
+          el.appendChild(rp);
+          setTimeout(function() { rp.remove(); }, 700);
+        });
+      });
+      var st = D.createElement('style');
+      st.textContent = '@keyframes ciq-ripple{to{transform:scale(1);opacity:0;}}';
+      D.head.appendChild(st);
+    }
+
+    // ── Scroll: Parallax ─────────────────────────────────────
+    function initParallax() {
+      var pEls = [];
+      D.querySelectorAll('[data-parallax]').forEach(function(el) {
+        pEls.push({ el: el, intensity: parseInt(el.getAttribute('data-parallax')) || 30 });
+      });
+      if (!pEls.length) return;
+      var ticking = false;
+      W.addEventListener('scroll', function() {
+        if (!ticking) {
+          requestAnimationFrame(function() {
+            var sy = W.scrollY;
+            var vh = W.innerHeight;
+            pEls.forEach(function(p) {
+              var r = p.el.getBoundingClientRect();
+              var mid = r.top + r.height / 2 - vh / 2;
+              p.el.style.transform = 'translateY(' + (mid / vh * p.intensity * -1) + 'px) translateZ(0)';
+            });
+            ticking = false;
+          });
+          ticking = true;
+        }
+      }, { passive: true });
+    }
+
+    // ── Scroll: Scale / Rotate / Blur on scroll ──────────────
+    function initScrollEffects() {
+      var scaleEls = D.querySelectorAll('[data-scroll-scale]');
+      var rotateEls = D.querySelectorAll('[data-scroll-rotate]');
+      var blurEls = D.querySelectorAll('[data-scroll-blur]');
+      var fadeEls = D.querySelectorAll('[data-scroll-depth-fade]');
+      var gradEls = D.querySelectorAll('[data-scroll-gradient]');
+      var stickyEls = D.querySelectorAll('[data-sticky-fade]');
+      var revealEls = D.querySelectorAll('[data-reveal-cards]');
+      if (!scaleEls.length && !rotateEls.length && !blurEls.length && !fadeEls.length && !gradEls.length && !stickyEls.length && !revealEls.length) return;
+      var ticking = false;
+      W.addEventListener('scroll', function() {
+        if (ticking) return;
+        requestAnimationFrame(function() {
+          var sy = W.scrollY; var vh = W.innerHeight; var dh = D.documentElement.scrollHeight;
+          scaleEls.forEach(function(el) {
+            var prog = Math.max(0, Math.min(1, (vh - el.getBoundingClientRect().top) / vh));
+            el.style.transform = 'scale(' + (0.92 + prog * 0.08) + ') translateZ(0)';
+          });
+          rotateEls.forEach(function(el) {
+            var prog = Math.max(0, Math.min(1, (vh - el.getBoundingClientRect().top) / vh));
+            el.style.transform = 'rotate(' + (prog * 8) + 'deg) translateZ(0)';
+          });
+          blurEls.forEach(function(el) {
+            var prog = Math.max(0, Math.min(1, (vh - el.getBoundingClientRect().top) / vh));
+            el.style.filter = 'blur(' + (8 - prog * 8) + 'px)';
+          });
+          fadeEls.forEach(function(el) {
+            var rect = el.getBoundingClientRect();
+            var prog = Math.max(0, Math.min(1, (vh - rect.top) / (vh + rect.height)));
+            el.style.opacity = String(prog);
+          });
+          gradEls.forEach(function(el) {
+            var prog = Math.max(0, Math.min(1, (vh - el.getBoundingClientRect().top) / vh));
+            var hue = Math.round(prog * 360);
+            el.style.background = 'linear-gradient(135deg, hsl(' + hue + ', 70%, 60%), hsl(' + ((hue+60)%360) + ', 70%, 60%))';
+          });
+          stickyEls.forEach(function(el) {
+            var rect = el.getBoundingClientRect();
+            var prog = Math.max(0, Math.min(1, (vh - rect.top) / vh));
+            el.style.opacity = String(prog);
+            el.style.position = rect.top <= 0 ? 'sticky' : 'relative';
+          });
+          revealEls.forEach(function(el) {
+            el.querySelectorAll('.card').forEach(function(card) {
+              var rect = card.getBoundingClientRect();
+              var prog = Math.max(0, Math.min(1, (vh - rect.top) / vh));
+              card.style.opacity = String(prog);
+              card.style.transform = 'translateY(' + (40 * (1-prog)) + 'px) translateZ(0)';
+            });
+          });
+          ticking = false;
+        });
+        ticking = true;
+      }, { passive: true });
+    }
+
+    // ── Count-up numbers ─────────────────────────────────────
+    function initCountUp() {
+      D.querySelectorAll('[data-countup]').forEach(function(el) {
+        var target = parseFloat(el.getAttribute('data-countup')) || 0;
+        var suffix = el.getAttribute('data-suffix') || '';
+        var obs = new IntersectionObserver(function(entries) {
+          if (!entries[0].isIntersecting) return;
+          obs.unobserve(el);
+          var dur = 1800; var t0 = null;
+          function step(ts) {
+            if (!t0) t0 = ts;
+            var prog = Math.min((ts - t0) / dur, 1);
+            var eased = 1 - Math.pow(1 - prog, 3);
+            el.textContent = (target % 1 === 0 ? Math.round(eased * target) : (eased * target).toFixed(1)) + suffix;
+            if (prog < 1) requestAnimationFrame(step);
+          }
+          requestAnimationFrame(step);
+        }, { threshold: 0.5 });
+        obs.observe(el);
+      });
+    }
+
+    // ── Cursor Glow System ───────────────────────────────────
+    function initCursorGlow() {
+      var sections = D.querySelectorAll('[data-cursor]');
+      if (!sections.length) return;
+
+      var blob = D.createElement('div');
+      blob.id = 'ciq-cursor-blob';
+      blob.style.cssText = 'position:fixed;pointer-events:none;z-index:99990;border-radius:50%;transition:opacity 0.3s ease;opacity:0;transform:translate(-50%,-50%);mix-blend-mode:normal;';
+      D.body.appendChild(blob);
+
+      var trail = D.createElement('div');
+      trail.id = 'ciq-cursor-trail';
+      trail.style.cssText = 'position:fixed;pointer-events:none;z-index:99989;border-radius:50%;transition:opacity 0.3s ease,width 0.3s ease,height 0.3s ease;opacity:0;transform:translate(-50%,-50%);';
+      D.body.appendChild(trail);
+
+      var mx = W.innerWidth/2, my = W.innerHeight/2;
+      var tx = mx, ty = my;
+      var currentSection = null;
+
+      function updateBlob(section) {
+        if (!section) { blob.style.opacity = '0'; trail.style.opacity = '0'; return; }
+        var type = section.getAttribute('data-cursor');
+        var color = section.getAttribute('data-cursor-color') || '#3b82f6';
+        var size = parseInt(section.getAttribute('data-cursor-size')) || 40;
+        var blur = parseInt(section.getAttribute('data-cursor-blur')) || 60;
+        var opacity = (parseInt(section.getAttribute('data-cursor-opacity')) || 40) / 100;
+        var dm = section.getAttribute('data-cursor-dm') === 'true';
+        if (dm && isMobile) { blob.style.opacity = '0'; return; }
+
+        blob.style.width = size + 'px';
+        blob.style.height = size + 'px';
+        blob.style.opacity = opacity;
+
+        if (type === 'spotlight') {
+          blob.style.background = 'radial-gradient(circle, ' + color + '55 0%, transparent 70%)';
+          blob.style.width = (size * 5) + 'px';
+          blob.style.height = (size * 5) + 'px';
+          blob.style.filter = 'blur(' + (blur/2) + 'px)';
+        } else if (type === 'neon-glow') {
+          blob.style.background = color;
+          blob.style.boxShadow = '0 0 '+(blur/2)+'px '+color+', 0 0 '+blur+'px '+color+', 0 0 '+(blur*2)+'px '+color;
+          blob.style.filter = '';
+        } else if (type === 'glass') {
+          blob.style.background = color + '22';
+          blob.style.backdropFilter = 'blur(8px)';
+          blob.style.border = '1px solid ' + color + '44';
+          blob.style.filter = '';
+        } else if (type === 'gradient') {
+          blob.style.background = 'linear-gradient(135deg, ' + color + ', ' + color + '88)';
+          blob.style.filter = 'blur(' + (blur/4) + 'px)';
+        } else if (type === 'trailing-glow') {
+          blob.style.background = color;
+          blob.style.filter = 'blur(' + (blur/3) + 'px)';
+          trail.style.width = (size * 2) + 'px';
+          trail.style.height = (size * 2) + 'px';
+          trail.style.background = color + '33';
+          trail.style.filter = 'blur(' + blur + 'px)';
+          trail.style.opacity = opacity * 0.6;
+        } else {
+          // soft-glow, blurred-glow, liquid
+          blob.style.background = color;
+          blob.style.filter = 'blur(' + blur + 'px)';
+        }
+      }
+
+      var activeSection = null;
+      D.addEventListener('mousemove', function(e) {
+        mx = e.clientX; my = e.clientY;
+        var sec = e.target.closest('[data-cursor]');
+        if (sec !== activeSection) {
+          activeSection = sec;
+          updateBlob(sec);
+        }
+      });
+
+      // Smooth follow loop
+      function loop() {
+        tx += (mx - tx) * 0.12;
+        ty += (my - ty) * 0.12;
+        blob.style.left = mx + 'px';
+        blob.style.top = my + 'px';
+        if (trail.style.opacity !== '0') {
+          trail.style.left = tx + 'px';
+          trail.style.top = ty + 'px';
+        }
+        requestAnimationFrame(loop);
+      }
+      loop();
+
+      // Expand on CTA hover
+      D.querySelectorAll('.btn-primary, .nav-cta, .btn-white').forEach(function(el) {
+        el.addEventListener('mouseenter', function() {
+          if (!activeSection) return;
+          blob.style.transform = 'translate(-50%,-50%) scale(1.6)';
+        });
+        el.addEventListener('mouseleave', function() {
+          blob.style.transform = 'translate(-50%,-50%) scale(1)';
+        });
+      });
+    }
+
+    // ── Init all ─────────────────────────────────────────────
+    function init() {
+      initEntrance();
+      if (!isMobile) { initTilt(); initMagnetic(); }
+      initRipple();
+      initParallax();
+      initScrollEffects();
+      initCountUp();
+      initCursorGlow();
+    }
+
+    if (D.readyState === 'complete' || D.readyState === 'interactive') {
+      requestAnimationFrame(init);
+    } else {
+      D.addEventListener('DOMContentLoaded', function() { requestAnimationFrame(init); });
+    }
+  })();
+  </script>
+
+  
+  
+  
+  
+  
+</body>
+</html>
